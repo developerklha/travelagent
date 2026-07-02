@@ -15,7 +15,7 @@ export default function Page() {
       <AboutSection />
       <FeaturedTours />
       <WhyChooseUs />
-      <TestimonialsSection />
+      {/* <TestimonialsSection /> */}
       <ContactSection />
       <SiteFooter />
     </main>
