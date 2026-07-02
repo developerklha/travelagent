@@ -60,7 +60,7 @@ export const tours: Tour[] = [
     slug: "himalayan-trek",
     title: "Himalayan Trek",
     duration: "10 Days",
-    price: "NU.0",
+    price: "$1200",
     description:
       "Ascend prayer-flag ridgelines and glacial valleys on a guided high-altitude trek through pristine alpine wilderness.",
     longDescription:
@@ -96,7 +96,7 @@ export const tours: Tour[] = [
     slug: "festival-experience",
     title: "Festival Experience",
     duration: "5 Days",
-    price: "NU.0",
+    price: "$1000",
     description:
       "Witness the color and rhythm of a Bhutanese Tshechu festival, with masked dances, music, and joyful celebration.",
     longDescription:

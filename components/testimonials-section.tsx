@@ -8,7 +8,7 @@ const testimonials = [
     name: "Eleanor Whitfield",
     location: "London, UK",
     avatar:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop",
+      "https://img.magnific.com/free-psd/contact-icon-illustration-isolated_23-2151903337.jpg?semt=ais_hybrid&w=740&q=80",
   },
   {
     quote:
@@ -16,7 +16,7 @@ const testimonials = [
     name: "Aman",
     location: "India",
     avatar:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop",
+      "https://img.magnific.com/free-psd/contact-icon-illustration-isolated_23-2151903337.jpg?semt=ais_hybrid&w=740&q=80",
   },
   {
     quote:
@@ -24,7 +24,7 @@ const testimonials = [
     name: "Sofia Martinez",
     location: "Madrid, Spain",
     avatar:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop",
+      "https://img.magnific.com/free-psd/contact-icon-illustration-isolated_23-2151903337.jpg?semt=ais_hybrid&w=740&q=80",
   },
 ]
 
